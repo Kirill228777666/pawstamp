@@ -1,4 +1,5 @@
 import type {Prediction} from './ml/quality';
+import {drawCapped} from './ml/pixels.mjs';
 import backdrop from './art/frames.webp';
 import sampleSheet from './art/samples.webp';
 import cancellation from './art/cancel.webp';
@@ -50,10 +51,7 @@ export async function decodeFile(file:File){
     const {naturalHeight:h,naturalWidth:w}=im;
     if(w*h>40_000_000||w<40||h<40||Math.max(w/h,h/w)>10)throw Error('dimensions');
     const k=Math.min(1,1800/Math.max(w,h)),c=canvas(Math.round(k*w),Math.round(k*h));
-    const g=c.getContext('2d')!;
-    g.imageSmoothingQuality='high';
-    g.fillStyle='#fffcf6';g.fillRect(0,0,c.width,c.height);
-    g.drawImage(im,0,0,c.width,c.height);
+    await drawCapped(im,c);
     return c;
   }finally{URL.revokeObjectURL(url);}
 }

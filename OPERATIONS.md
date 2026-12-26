@@ -41,8 +41,10 @@ python tests/browser.py --browser firefox --width 390 --height 844 --out .local/
 python tests/browser.py --browser chromium --url file --width 320 --height 690 --axe --out .local/offline
 python tests/focus.py --photo examples/pair.png --out .local/focus --w 360 --h 800 --ms --axe
 python tests/recovery.py --out .local/recovery
+python tests/large_photo.py --out .local/large-check.json
+python tests/test_pilot.py
 ```
 
-The tests use only a loopback service or the local HTML. They cover totals, idempotency, concurrency, a stale sponsor quote, binary image exports, EXIF removal, payment decline, refund, payout, storage denial, model skip, interrupted acknowledgement, mobile widths, local album, accessible names, bilingual layouts, reversible focus and saved invitation images. Automated accessibility findings cannot establish complete WCAG conformance. Touch emulation cannot substitute for physical phone testing.
+The tests use only a loopback service or the local HTML. The [large image checks](evidence/large-photo.json) generate four synthetic patterns including a 4,032 × 3,024 input. They check 200 positions per pattern against independent area-integration arithmetic and compare the final model-input hashes across browsers. The banded resizer limits intermediate readback. The platform may still allocate a decoded image, so files near the 40-megapixel cap can be expensive on a phone. They cover totals, idempotency, concurrency, a stale sponsor quote, binary image exports, EXIF removal, payment decline, refund, payout, storage denial, model skip, interrupted acknowledgement, mobile widths, local album, accessible names, bilingual layouts, reversible focus and saved invitation images. Automated accessibility findings cannot establish complete WCAG conformance. Touch emulation cannot substitute for physical phone testing.
 
 If an API request is interrupted, retry the same details to reuse its command ID. Check **Funds** before entering a different gift. In-memory fallback disappears with the tab. For a full demo book use a fresh profile. Do not erase a user's stored cards as part of testing.

@@ -1,0 +1,140 @@
+{
+  "population": "Ordered development JPEGs with separate two PNG fixture check. No fitting.",
+  "jpeg_n": 120,
+  "model_sha256": "cd53258ef80a13ecadabe99248d964589cba9d8e79724c572831969fd9cf3936",
+  "resizer_sha256": "43e7060ef12f7ab7bcedad0c917d39e83b6b6d4a95257cf715378cfa6397483c",
+  "browsers": {
+    "chromium": {
+      "version": "161.0.8219.4",
+      "cap_count": 0,
+      "median_and_p95": {
+        "decode_ms": [
+          0.1,
+          1.395
+        ],
+        "prep_ms": [
+          7.8,
+          11.39
+        ],
+        "model_ms": [
+          124.0,
+          139.0
+        ]
+      },
+      "png": [
+        {
+          "old": 0.9155331213819379,
+          "new": 0.914198598954372,
+          "old_auto": true,
+          "new_auto": true
+        },
+        {
+          "old": 0.6827316037788217,
+          "new": 0.6699465863637555,
+          "old_auto": false,
+          "new_auto": false
+        }
+      ]
+    },
+    "firefox": {
+      "version": "162.0.1",
+      "cap_count": 0,
+      "median_and_p95": {
+        "decode_ms": [
+          2.0,
+          6.0
+        ],
+        "prep_ms": [
+          9.0,
+          23.95
+        ],
+        "model_ms": [
+          229.5,
+          493.45
+        ]
+      },
+      "png": [
+        {
+          "old": 0.8698020082353445,
+          "new": 0.914198598954372,
+          "old_auto": false,
+          "new_auto": true
+        },
+        {
+          "old": 0.6921522375518495,
+          "new": 0.6699465863637555,
+          "old_auto": false,
+          "new_auto": false
+        }
+      ]
+    },
+    "edge": {
+      "version": "159.0.4402.78",
+      "cap_count": 0,
+      "median_and_p95": {
+        "decode_ms": [
+          0.6,
+          1.975
+        ],
+        "prep_ms": [
+          10.85,
+          17.425
+        ],
+        "model_ms": [
+          119.0,
+          130.0
+        ]
+      },
+      "png": [
+        {
+          "old": 0.8692914224507549,
+          "new": 0.914198598954372,
+          "old_auto": false,
+          "new_auto": true
+        },
+        {
+          "old": 0.6905192729076577,
+          "new": 0.6699465863637555,
+          "old_auto": false,
+          "new_auto": false
+        }
+      ]
+    }
+  },
+  "example_pngs": {
+    "old": {
+      "all_agree": 1,
+      "n": 2,
+      "all_rgb_bytes_identical": 0,
+      "mean_score_range": 0.02783116635210542,
+      "max_score_range": 0.04624169893118302,
+      "p95_score_range": 0.04440064567327526
+    },
+    "new": {
+      "all_agree": 2,
+      "n": 2,
+      "all_rgb_bytes_identical": 2,
+      "mean_score_range": 0.0,
+      "max_score_range": 0.0,
+      "p95_score_range": 0.0
+    }
+  },
+  "development_jpegs": {
+    "old": {
+      "all_agree": 115,
+      "n": 120,
+      "all_rgb_bytes_identical": 0,
+      "mean_score_range": 0.04816835420115176,
+      "max_score_range": 0.9212107711786935,
+      "p95_score_range": 0.21975843999999398
+    },
+    "new": {
+      "all_agree": 120,
+      "n": 120,
+      "all_rgb_bytes_identical": 107,
+      "mean_score_range": 0.002740681446126449,
+      "max_score_range": 0.3184012289809702,
+      "p95_score_range": 0.0005046258230699736
+    }
+  }
+}

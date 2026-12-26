@@ -4,6 +4,7 @@ import {gunzipSync} from 'fflate';
 import loaderCode from '../../node_modules/onnxruntime-web/dist/ort-wasm-simd-threaded.mjs?raw';
 import modelURL from './cutout.onnx?url';
 import policy from './policy.json';
+import {modelInput} from './pixels.mjs';
 import {calibrate,type Fit} from './quality';
 async function bytes(url:string){
   const r=await fetch(url,{signal:AbortSignal.timeout(60000)});
@@ -56,15 +57,7 @@ export async function infer(rgb:Uint8Array,fit:Fit){
   return result;
 }
 export async function predict(input:HTMLCanvasElement){
-  const scale=S/Math.max(input.width,input.height);
-  const w=Math.max(1,Math.round(input.width*scale)),h=Math.max(1,Math.round(input.height*scale));
-  const x=(S-w)>>1,y=(S-h)>>1;
-  const c=document.createElement('canvas');c.width=c.height=S;
-  const g=c.getContext('2d',{willReadFrequently:true})!;
-  g.fillStyle='rgb(128,128,128)';g.fillRect(0,0,S,S);g.imageSmoothingQuality='high';
-  g.drawImage(input,0,0,input.width,input.height,x,y,w,h);
-  const rgba=g.getImageData(0,0,S,S).data;
-  const rgb=new Uint8Array(S*S*3);
-  for(let i=0;i<S*S;i++){rgb[i*3]=rgba[i*4];rgb[i*3+1]=rgba[i*4+1];rgb[i*3+2]=rgba[i*4+2];}
-  return infer(rgb,{x,y,w,h});
+  const g=input.getContext('2d')!;
+  const {rgb,fit}=modelInput(g.getImageData(0,0,input.width,input.height).data,input.width,input.height,S);
+  return infer(rgb,fit);
 }

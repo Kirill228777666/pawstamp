@@ -1,0 +1,50 @@
+[
+  {
+    "condition": "Original",
+    "n": 300,
+    "mean_iou": 0.8652131185465934,
+    "delta": 0.0,
+    "low": 0.0,
+    "high": 0.0,
+    "accepted": 176,
+    "failed": 6,
+    "selected_precision": 0.9659090909090909,
+    "frames": 124
+  },
+  {
+    "condition": "Quarter resolution",
+    "n": 300,
+    "mean_iou": 0.8051671280763968,
+    "delta": -0.06004599047019648,
+    "low": -0.07688441650373898,
+    "high": -0.0444492695348995,
+    "accepted": 116,
+    "failed": 4,
+    "selected_precision": 0.9655172413793104,
+    "frames": 184
+  },
+  {
+    "condition": "Underexposure",
+    "n": 300,
+    "mean_iou": 0.8564592196347036,
+    "delta": -0.00875389891188969,
+    "low": -0.01330781065524138,
+    "high": -0.0032193844163943683,
+    "accepted": 142,
+    "failed": 3,
+    "selected_precision": 0.9788732394366197,
+    "frames": 158
+  },
+  {
+    "condition": "Gaussian blur",
+    "n": 300,
+    "mean_iou": 0.7970547283234831,
+    "delta": -0.0681583902231101,
+    "low": -0.08605246103072409,
+    "high": -0.051706829371615914,
+    "accepted": 107,
+    "failed": 6,
+    "selected_precision": 0.9439252336448598,
+    "frames": 193
+  }
+]

@@ -44,6 +44,20 @@ The test covers 1,411 contributors with pets. The 95% interval for mean IoU is 0
 - In an [exploratory lookalike panel](evidence/lookalikes.json), 44/271 photos with other animal or teddy bear labels also triggered a cutout. Annotations can be incomplete. This is a reason to keep the visual model outside all financial verification.
 - Good overlap can still lose whiskers, omit an ear, merge pets or remove important context. The app always offers a frame. The forecast for any particular new picture is uncertain. Validation says nothing about willingness to pay.
 
+## Transfer to the competition starter photos
+
+The [public Kaggle notebook](https://www.kaggle.com/code/kiriller77/pawstamp-private-pet-cutouts-for-digital-giving) attaches the official starter files and processes all 9,912 Pawpularity training photos. It reads 12 image context flags and ignores the attention score. The main question is how often a shelter would encounter the frame editor. We cannot measure target IoU or giving behavior from these files.
+
+| Slice | Photos | Automatic cutouts | Share |
+| --- | ---: | ---: | ---: |
+| All photos | 9,912 | 2,318 | 23.4% |
+| Near, eyes and face, with unobstructed context¹ | 4,567 | 1,579 | 34.6% |
+| Other photos | 5,345 | 739 | 13.8% |
+| Group flag | 1,282 | 101 | 7.9% |
+| Collage flag | 492 | 25 | 5.1% |
+
+¹ The proxy also requires no group, blur, occlusion, collage, human or information flag. The last two rows overlap other categories. These are associations. The frames, manual controls and one-pet focus are important first steps for this population. Evaluate satisfaction on consented shelter photos before considering a different policy.
+
 ## Deployment parity
 
 For the identical 60 development RGB tensors (24 cats, 24 dogs, 12 controls), all 60 routes agreed with Python in each of Chromium, Firefox and Edge. The hard mask pixels agreed on the sampled set. Mean absolute probability difference averaged 7.2 × 10⁻⁸. This isolates runtime arithmetic. Image decoders, color management and resizing can still differ.
@@ -55,3 +69,18 @@ For the identical 60 development RGB tensors (24 cats, 24 dogs, 12 controls), al
 | [Edge](evidence/browser_edge.json) | 122.5 | 140.1 |
 
 Numbers cover the two warm inference passes, copy operations and decision rule. They exclude loading, decoding and UI work. Mobile layout emulation does not measure phone CPU or battery use. A physical-device pilot remains necessary.
+
+### From the original file to the decision
+
+Equal-tensor checks can miss a difference in the pixels a browser supplies. In an end-to-end Firefox test, the very same example PNG received a quality estimate of 87% compared with Chromium’s 92%. At the preset 90% threshold that changed the first screen. Browser-dependent canvas minification was the cause for this specific PNG. The revised pipeline uses area weights for shrinking, pixel-centred bilinear interpolation for enlargement, and a single rounding after integrating both axes. It integrates large files in strips before the 1,800-pixel cap. Model weights, features, threshold and evaluation set are unchanged.
+
+The [file-input study](evidence/resize.json) uses the first 48 cats, 48 dogs and 24 controls in the deterministic development ordering for this check, plus the two separate synthetic example PNGs. Each engine evaluated both resizing paths for each file.
+
+| Agreement across Chromium, Firefox and Edge | Browser scaling | Shared resizer |
+| --- | ---: | ---: |
+| Same choice on the development JPEGs | 115/120 | 120/120 |
+| Exact model-input bytes on the JPEGs | 0/120 | 107/120 |
+| Mean range of the quality estimates | 0.0482 | 0.0027 |
+| Same choice on the example PNGs | 1/2 | 2/2 |
+
+The PNG estimates now agree at 91.4% for Mochi and 67.0% for the two dogs. On development JPEGs, the largest remaining score difference was 0.318. Native decoding and colour management can still differ by browser. These checks cover consistency on this small sample. They do not establish that every browser will agree, or that preprocessing alone improves IoU. The original Open Images numbers in this report come from the frozen Python evaluation.

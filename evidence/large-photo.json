@@ -1,0 +1,176 @@
+{
+  "chromium": [
+    {
+      "source": [
+        4032,
+        3024
+      ],
+      "size": [
+        1800,
+        1350
+      ],
+      "mismatches": 0,
+      "resize_ms": 210,
+      "model_rgb": "0f1d0d049590c14813dfc11dadc6bd7e301471d4fc3a2e2677a8892b7322e757",
+      "bytes": 586688
+    },
+    {
+      "source": [
+        2049,
+        3581
+      ],
+      "size": [
+        1030,
+        1800
+      ],
+      "mismatches": 0,
+      "resize_ms": 132,
+      "model_rgb": "831d2c03b43ce1465aea6718f0cc73bcb7d965ede7619bbf3543fe476273e0bb",
+      "bytes": 369118
+    },
+    {
+      "source": [
+        1801,
+        1800
+      ],
+      "size": [
+        1800,
+        1799
+      ],
+      "mismatches": 0,
+      "resize_ms": 109,
+      "model_rgb": "06a0feb53f916308c444f79d813231685d63077d4800053eee7c2a3588ceaea9",
+      "bytes": 168247
+    },
+    {
+      "source": [
+        4000,
+        400
+      ],
+      "size": [
+        1800,
+        180
+      ],
+      "mismatches": 0,
+      "resize_ms": 24,
+      "model_rgb": "e4504584298b57eae05129d5792cdbecd9d7942221473d30063141e1c3b001b2",
+      "bytes": 86694
+    }
+  ],
+  "firefox": [
+    {
+      "source": [
+        4032,
+        3024
+      ],
+      "size": [
+        1800,
+        1350
+      ],
+      "mismatches": 0,
+      "resize_ms": 216,
+      "model_rgb": "0f1d0d049590c14813dfc11dadc6bd7e301471d4fc3a2e2677a8892b7322e757",
+      "bytes": 726005
+    },
+    {
+      "source": [
+        2049,
+        3581
+      ],
+      "size": [
+        1030,
+        1800
+      ],
+      "mismatches": 0,
+      "resize_ms": 124,
+      "model_rgb": "831d2c03b43ce1465aea6718f0cc73bcb7d965ede7619bbf3543fe476273e0bb",
+      "bytes": 461264
+    },
+    {
+      "source": [
+        1801,
+        1800
+      ],
+      "size": [
+        1800,
+        1799
+      ],
+      "mismatches": 0,
+      "resize_ms": 118,
+      "model_rgb": "06a0feb53f916308c444f79d813231685d63077d4800053eee7c2a3588ceaea9",
+      "bytes": 209608
+    },
+    {
+      "source": [
+        4000,
+        400
+      ],
+      "size": [
+        1800,
+        180
+      ],
+      "mismatches": 0,
+      "resize_ms": 23,
+      "model_rgb": "e4504584298b57eae05129d5792cdbecd9d7942221473d30063141e1c3b001b2",
+      "bytes": 96128
+    }
+  ],
+  "edge": [
+    {
+      "source": [
+        4032,
+        3024
+      ],
+      "size": [
+        1800,
+        1350
+      ],
+      "mismatches": 0,
+      "resize_ms": 212,
+      "model_rgb": "0f1d0d049590c14813dfc11dadc6bd7e301471d4fc3a2e2677a8892b7322e757",
+      "bytes": 586688
+    },
+    {
+      "source": [
+        2049,
+        3581
+      ],
+      "size": [
+        1030,
+        1800
+      ],
+      "mismatches": 0,
+      "resize_ms": 134,
+      "model_rgb": "831d2c03b43ce1465aea6718f0cc73bcb7d965ede7619bbf3543fe476273e0bb",
+      "bytes": 369118
+    },
+    {
+      "source": [
+        1801,
+        1800
+      ],
+      "size": [
+        1800,
+        1799
+      ],
+      "mismatches": 0,
+      "resize_ms": 109,
+      "model_rgb": "06a0feb53f916308c444f79d813231685d63077d4800053eee7c2a3588ceaea9",
+      "bytes": 168247
+    },
+    {
+      "source": [
+        4000,
+        400
+      ],
+      "size": [
+        1800,
+        180
+      ],
+      "mismatches": 0,
+      "resize_ms": 24,
+      "model_rgb": "e4504584298b57eae05129d5792cdbecd9d7942221473d30063141e1c3b001b2",
+      "bytes": 86694
+    }
+  ]
+}

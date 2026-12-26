@@ -2,7 +2,7 @@
 
 A household that has adopted a pet has both a photo and a reason to thank somebody. The shelter can offer a personal card in a follow-up message to adopters who have opted in. The family chooses the amount, a sample cause and the person to receive the card. They deliver the image themselves. The shelter does not need a mailing list of recipients or a collection of donors' pet photos.
 
-This is a product hypothesis. Nobody has donated through Pawstamp, opted in to a trial or committed sponsorship. [SPCA Selangor](https://www.spca.org.my/donation-form/) already offers an online giving form and [birthday giving](https://www.spca.org.my/news/birthday-giving/). [Tribute cards](https://secure.aspca.org/donate/honor) exist in animal fundraising elsewhere. These are precedents, independent of this demo. Local demand and willingness to pay must be measured.
+This is a product hypothesis. Nobody has donated through Pawstamp, opted in to a trial or committed sponsorship. [SPCA Selangor](https://www.spca.org.my/donation-form/) already offers an online giving form and [birthday giving](https://www.spca.org.my/news/birthday-giving/). [Tribute cards](https://secure.aspca.org/donate/honor) exist in animal fundraising elsewhere. These are precedents, independent of this demo. [PAWS Malaysia](https://www.paws.org.my/sponsor/) also describes pooling sponsor support for care. Local demand for a card and willingness to pay for it must be measured.
 
 ## What happens today
 
@@ -29,11 +29,14 @@ The primary calculation excludes sponsorship. Assume 20 visitors complete one RM
 | --- | ---: | ---: | ---: |
 | Zero gifts | RM 0 | RM 0 | −RM 40 |
 | 5 × RM 20 | RM 100 | RM 92 | RM 52 |
+| 16 × RM 20 | RM 320 | RM 294.40 | RM 254.40 |
 | 20 × RM 20 | RM 400 | RM 368 | RM 328 |
 | 50 × RM 20 | RM 1,000 | RM 920 | RM 880 |
 | 20 × RM 20 with a capped RM 100 sponsor | RM 400 | RM 468 | RM 428 |
 | 20 × RM 5 | RM 100 | RM 77 | RM 37 |
 | 5 × RM 10, one refund, paid hosting and transfer | RM 50 | RM 34.80 | −RM 36.50 |
+
+For an order-of-magnitude check, [M+R Benchmarks 2026](https://mrbenchmarks.com/website-performance/) reports that 1.6% of visitors to participating nonprofits’ sites gave. The 16-gift row uses that figure. It pools diverse websites and audiences and cannot predict Malaysian adoption campaigns. The product’s 2% setting remains a scenario. Drag the first slider to 16 to reproduce the additional row. Costs per donor rise if people need an incentive to open an invitation.
 
 Ordinary costs above assume RM 0 hosting and hosted inference, two hours of review at an illustrative RM 20/hour, and no paid acquisition. Three completed RM 20 gifts cover the RM 40 fixed assumption without a sponsor. The last row adds RM 25 hosting, RM 5 transfer overhead and RM 1.30 of retained fees on a returned gift. Archive, tax, fraud, dispute, consent and compliance costs depend on the merchant. Spending RM 400 on acquisition in the 20-gift base case would leave **−RM 72**. The project makes no return forecast. See [the calculation](research/pilot.py).
 
