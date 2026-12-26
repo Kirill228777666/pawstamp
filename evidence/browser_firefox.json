@@ -1,0 +1,18 @@
+{
+  "browser": "firefox",
+  "engine": "162.0.1",
+  "model": "PS-OI-01-large-half",
+  "sha": "cd53258ef80a13ecadabe99248d964589cba9d8e79724c572831969fd9cf3936",
+  "init_loopback_ms": 344,
+  "n": 60,
+  "pixels": 4327360,
+  "web_p50_ms": 158.5,
+  "web_p95_ms": 232.45,
+  "mae": 7.160581514398245e-08,
+  "maxerr": 1.8775463104248047e-05,
+  "max_per_photo_pixel_disagreement": 0.0,
+  "max_route_score_delta": 0.0001864963232449668,
+  "max_feature_delta": 0.00011401139066863353,
+  "auto": 21,
+  "matching_decisions": 60
+}

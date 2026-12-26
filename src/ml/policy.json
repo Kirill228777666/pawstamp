@@ -1,0 +1,34 @@
+{
+  "version": "PS-OI-01-large-half",
+  "ready": true,
+  "flip": true,
+  "pixel": 0.5,
+  "means": [
+    5.479438655974445,
+    0.6587592530825235,
+    0.6619236551076723,
+    0.41756346848964254,
+    0.09255589042142179,
+    0.6841053591870835
+  ],
+  "sd": [
+    8.897744959779134,
+    0.4329537961203206,
+    0.44082609232368025,
+    0.3161381035942457,
+    0.18125166655304312,
+    0.43884228994964536
+  ],
+  "coef": [
+    0.33219385828112774,
+    1.4139229426219486,
+    0.6986117020239386,
+    0.5804505018727996,
+    -1.8750242532259633,
+    1.4116647076489788
+  ],
+  "intercept": -1.1427007596202297,
+  "cut": 0.9,
+  "facts": "Open Images test \u00b7 1,690 pet photos. Mean IoU 0.855. 54.5% used automatic cutouts. 888 of 922 auto-cutouts reached 0.70 IoU. 1 of 500 non-mammal controls passed.",
+  "factsMs": "Ujian Open Images \u00b7 1,690 foto haiwan. Purata IoU 0.855. 54.5% dipotong secara automatik. 888 daripada 922 potongan mencapai IoU 0.70. 1 daripada 500 kawalan bukan mamalia lulus."
+}

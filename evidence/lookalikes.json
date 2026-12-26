@@ -1,0 +1,68 @@
+{
+  "n": 271,
+  "automatic": 44,
+  "rate": 0.16236162361623616,
+  "by_label": [
+    {
+      "label": "Bear",
+      "size": 18,
+      "sum": 2,
+      "mean": 0.1111111111111111
+    },
+    {
+      "label": "Cattle",
+      "size": 30,
+      "sum": 3,
+      "mean": 0.1
+    },
+    {
+      "label": "Fox",
+      "size": 30,
+      "sum": 6,
+      "mean": 0.2
+    },
+    {
+      "label": "Horse",
+      "size": 30,
+      "sum": 1,
+      "mean": 0.03333333333333333
+    },
+    {
+      "label": "Lion",
+      "size": 30,
+      "sum": 15,
+      "mean": 0.5
+    },
+    {
+      "label": "Rabbit",
+      "size": 30,
+      "sum": 7,
+      "mean": 0.23333333333333334
+    },
+    {
+      "label": "Sheep",
+      "size": 30,
+      "sum": 2,
+      "mean": 0.06666666666666667
+    },
+    {
+      "label": "Squirrel",
+      "size": 30,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "label": "Teddy bear",
+      "size": 23,
+      "sum": 0,
+      "mean": 0.0
+    },
+    {
+      "label": "Tiger",
+      "size": 20,
+      "sum": 8,
+      "mean": 0.4
+    }
+  ],
+  "source_sha": "e077e78d83987a65f4c0d630e9c01e38dfaf82b36bdb1f7e4d62b0b3ce7ebf4a"
+}

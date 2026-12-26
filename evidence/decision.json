@@ -1,0 +1,43 @@
+{
+  "run": "PS-OI-01",
+  "when": "2026-12-26T16:11:17.664890+00:00",
+  "selected": "large",
+  "storage": "half",
+  "checkpoint_best_dev": {
+    "small": 0.831164,
+    "large": 0.861038
+  },
+  "large_margin_required": 0.01,
+  "storage_allowed_loss": 0.001,
+  "version": "PS-OI-01-large-half",
+  "prior_threshold": 0.175,
+  "gate_cut": 0.9,
+  "area": 0.015,
+  "pixel": 0.5,
+  "usable": 0.7,
+  "quality_target": 0.94,
+  "negative_ceiling": 0.02,
+  "score_opened": false,
+  "cohort": "73a62667ebc34ca54fafc0fea4c132e16fcd3d558f30bf1610d82f0a6b000ab9",
+  "filename": "large_half.onnx",
+  "model_sha": "cd53258ef80a13ecadabe99248d964589cba9d8e79724c572831969fd9cf3936",
+  "weights_sha": "5a07bcfb3f3160f4601b8509cdb3de532340bb4f1a1274489f5bfb65d25e238a",
+  "gate_sha": "f09444107f1fd4042cef4a188b054b9b1ef5436f03f3b873cf38320111a9a466",
+  "prior_sha": "f7088c273e997a0263cc7fda31e7d33e5c0032c27ba44576699505096b375edc",
+  "evaluation": {
+    "author_bootstrap": 5000,
+    "seed": 7017,
+    "boundary_tolerance_px": 3,
+    "slices": [
+      "cat",
+      "dog",
+      "one",
+      "multiple",
+      "<10%",
+      "10-40%",
+      ">=40%",
+      "luma<70",
+      "luma>=70"
+    ]
+  }
+}

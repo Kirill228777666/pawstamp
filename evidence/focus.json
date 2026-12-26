@@ -1,0 +1,41 @@
+[
+  {
+    "view": "Original",
+    "n": 143,
+    "mean_iou": 0.4793788673837809,
+    "paired_lift": 0.0,
+    "lo": 0.0,
+    "hi": 0.0,
+    "higher": 0,
+    "lower": 0,
+    "usable": 54,
+    "automatic": 4,
+    "failed_automatic": 4
+  },
+  {
+    "view": "Fixed centre",
+    "n": 143,
+    "mean_iou": 0.3818953330991946,
+    "paired_lift": -0.09748353428458623,
+    "lo": -0.14106885571617836,
+    "hi": -0.05313633399628401,
+    "higher": 42,
+    "lower": 93,
+    "usable": 36,
+    "automatic": 29,
+    "failed_automatic": 21
+  },
+  {
+    "view": "Coarse tap proxy",
+    "n": 143,
+    "mean_iou": 0.6226782207847463,
+    "paired_lift": 0.14329935340096545,
+    "lo": 0.10687622243151768,
+    "hi": 0.1820290154512278,
+    "higher": 108,
+    "lower": 33,
+    "usable": 76,
+    "automatic": 20,
+    "failed_automatic": 9
+  }
+]

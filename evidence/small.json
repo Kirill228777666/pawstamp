@@ -1,0 +1,116 @@
+{
+  "run": "PS-OI-01",
+  "kind": "small",
+  "history": [
+    {
+      "model": "small",
+      "epoch": 1,
+      "loss": 1.08172,
+      "dev_iou": 0.744001,
+      "elapsed_s": 228.0
+    },
+    {
+      "model": "small",
+      "epoch": 2,
+      "loss": 0.631007,
+      "dev_iou": 0.663018,
+      "elapsed_s": 428.1
+    },
+    {
+      "model": "small",
+      "epoch": 3,
+      "loss": 0.535249,
+      "dev_iou": 0.720519,
+      "elapsed_s": 640.4
+    },
+    {
+      "model": "small",
+      "epoch": 4,
+      "loss": 0.484185,
+      "dev_iou": 0.756192,
+      "elapsed_s": 1045.5
+    },
+    {
+      "model": "small",
+      "epoch": 5,
+      "loss": 0.446963,
+      "dev_iou": 0.75062,
+      "elapsed_s": 1156.6
+    },
+    {
+      "model": "small",
+      "epoch": 6,
+      "loss": 0.416118,
+      "dev_iou": 0.786275,
+      "elapsed_s": 1268.4
+    },
+    {
+      "model": "small",
+      "epoch": 7,
+      "loss": 0.383063,
+      "dev_iou": 0.793779,
+      "elapsed_s": 1394.1
+    },
+    {
+      "model": "small",
+      "epoch": 8,
+      "loss": 0.350972,
+      "dev_iou": 0.800546,
+      "elapsed_s": 1534.5
+    },
+    {
+      "model": "small",
+      "epoch": 9,
+      "loss": 0.320467,
+      "dev_iou": 0.811894,
+      "elapsed_s": 1667.8
+    },
+    {
+      "model": "small",
+      "epoch": 10,
+      "loss": 0.296938,
+      "dev_iou": 0.816738,
+      "elapsed_s": 1799.1
+    },
+    {
+      "model": "small",
+      "epoch": 11,
+      "loss": 0.275816,
+      "dev_iou": 0.824276,
+      "elapsed_s": 1916.6
+    },
+    {
+      "model": "small",
+      "epoch": 12,
+      "loss": 0.257069,
+      "dev_iou": 0.829972,
+      "elapsed_s": 2033.6
+    },
+    {
+      "model": "small",
+      "epoch": 13,
+      "loss": 0.244705,
+      "dev_iou": 0.831164,
+      "elapsed_s": 2157.6
+    },
+    {
+      "model": "small",
+      "epoch": 14,
+      "loss": 0.237508,
+      "dev_iou": 0.829826,
+      "elapsed_s": 2276.2
+    }
+  ],
+  "best_dev_iou": 0.831164,
+  "seed": 1709,
+  "epochs": 14,
+  "batch": 24,
+  "device": "cuda",
+  "params": 1084130,
+  "cohort": "73a62667ebc34ca54fafc0fea4c132e16fcd3d558f30bf1610d82f0a6b000ab9",
+  "torch_version": "2.10.0+cu128",
+  "timm_version": "1.0.24",
+  "train": 9619,
+  "val": 607,
+  "test_used": false
+}
